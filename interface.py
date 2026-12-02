@@ -60,12 +60,12 @@ class ChessDavyUI:
                 row_cells.append(cell)
             lignes.append(ft.Row(row_cells, alignment=ft.MainAxisAlignment.CENTER, spacing=0))
 
-        echiquier_box = ft.Container(content=ft.Column(lignes, spacing=0), border=ft.border.all(3, "#1E1C1A"), border_radius=6)
+        echiquier_box = ft.Container(content=ft.Column(lignes, spacing=0), border=ft.Border.all(3, "#1E1C1A"), border_radius=6)
 
         self.analyse_txt = ft.Text("", size=12, color="#E2E8F0", max_lines=2)
         carte_analyse = ft.Container(
             bgcolor=BG_CARD, padding=10, border_radius=8,
-            border=ft.border.only(left=ft.border.BorderSide(4, GREEN_ACCENT)),
+            border=ft.Border.only(left=ft.BorderSide(4, GREEN_ACCENT)),
             content=ft.Row([ft.Icon(ft.Icons.PSYCHOLOGY, color=GREEN_ACCENT, size=22), ft.Container(content=self.analyse_txt, expand=True)], spacing=10),
         )
 
