@@ -71,7 +71,7 @@ class ChessDavyUI:
 
         self.dropdown_niveau = ft.Dropdown(
             value="1", width=185, bgcolor=BG_CARD, border_color="#45423E", text_size=13,
-            on_change=self._changer_niveau,
+            on_select=self._changer_niveau,
             options=[ft.dropdown.Option(str(n.id), f"{n.nom} ({n.elo})") for n in NIVEAUX_ENTRAINEMENT],
         )
 
